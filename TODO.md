@@ -1,0 +1,4 @@
+- [x] Delete lib/models/review.dart
+ - [x] Edit lib/models/product.dart to remove import and rating methods
+- [x] Edit lib/l10n/app_localizations.dart to remove review-related strings and getters
+- [x] Edit lib/widgets/product_card.dart to remove rating display
